@@ -19,34 +19,28 @@ See section URL for syntax.
 ## URL
 
 #### Shapefile
-**syntax:** file:/path/shapefile.shp
+**syntax:** file:/path/shapefile.shp  
 **sample:** file:/transportation/highway.shp
 
-
 #### Feature Layer Markup Language (FLML)
-**syntax:** file:/data/file.flml
+**syntax:** file:/data/file.flml  
 **sample:** file:/transportation/highway.flml
 
-
 #### Access (Personal Geodatabase)
-**syntax:** pgdb:file:/path/database.mdb?table={table name}&column={geometry column name}
+**syntax:** pgdb:file:/path/database.mdb?table={table name}&column={geometry column name}  
 **sample:** pgdb:file:/data/transportation.mdb?table=highway&column=geometry
 
-
 #### Worldfile
-**syntax:** file:/path/file.{worldfile extension}
+**syntax:** file:/path/file.{worldfile extension}  
 **sample:** file:/transportation/highway.pgw
 
-
 #### MBFile
-**syntax:** sqlite:mbtiles:/path/database.mbtiles
+**syntax:** sqlite:mbtiles:/path/database.mbtiles  
 **sample:** sqlite:mbtiles:/transportation/highway.mbtiles
 
-
 #### ASCII Grid
-**syntax:** file:/path/file.{ASCII grid extension}
+**syntax:** file:/path/file.{ASCII grid extension}  
 **sample:** file:/transportation/highway.asc
-
 
 #### Saga Grid
 **syntax:** file:/path/file.{Saga grid extension}
