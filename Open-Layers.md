@@ -10,7 +10,7 @@ Supported Layer formats: Shapefile, flml-files, Worldfiles, MBTiles, ARCInfo ASC
 #### Open URL Action
 Menu -> File -> Open URL
 
-See [Layer URL](https://github.com/AndreasWBartels/JGISShell/wiki/Layer-URL) for syntax.
+See [Layer URL](https://github.com/AndreasWBartels/JGISShell/wiki/Layer-URL) for URL syntax.
 
 ## Drag and Drop
 see Open Action for supported formats
@@ -30,4 +30,4 @@ facade.map()
           , facade.layerReference(url)
           );
 ```
-See [Layer URL](https://github.com/AndreasWBartels/JGISShell/wiki/Layer-URL) for syntax.
+See [Layer URL](https://github.com/AndreasWBartels/JGISShell/wiki/Layer-URL) for URL syntax.
