@@ -4,6 +4,10 @@ Open Menu Help -> API
 
 ## Scripts
 
+see file config/script-module-configuration.xml
+
+and schemas doc/schema/net/anwiba/schema/module/scripting/configuration.xsd
+
 ### Groovy
 Configuration
 ```xml
@@ -80,10 +84,6 @@ public class LoadShapeFile implements IScript {
 }
 ``` 
 ## Anchor Points
-Configuration
-
-see file config/script-module-configuration.xml
-and schemas doc/schema/net/anwiba/schema/module/scripting/configuration.xsd
 
 ###Initialisation
 Configuration
