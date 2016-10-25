@@ -1,6 +1,6 @@
 ## Java Doc
 
-Open Menu Help -> API
+Open menu Help -> API
 
 ## Scripts
 
