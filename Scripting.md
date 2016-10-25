@@ -112,7 +112,7 @@ Configuration
   </closer>
 ``` 
 Groovy Binding
-* facadeChapter 
+* facade 
 
 Java Injection
 * IFacade
