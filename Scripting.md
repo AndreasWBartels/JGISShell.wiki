@@ -100,6 +100,7 @@ Groovy Binding
 
 Java Injection
 * IFacade
+
 ### Closing
 Configuration
 ```xml
@@ -115,13 +116,14 @@ Groovy Binding
 
 Java Injection
 * IFacade
-Mode
+
+### Mode
 Configuration
 ```xml
   <modes>
     <mode>
         <name>FOO</name>
-        <description>Foo und so weiter</description>
+        <description>Foo and so on</description>
         <icon>net/anwiba/script/icons/misc.png</icon>
         <initializer>
           :
@@ -146,6 +148,7 @@ Java Injection
 * ICoordinateReferenceSystem
 * IGeometryReceiver
 * IFacade
+
 ### Toolbar
 Configuration
 ```xml
@@ -172,7 +175,9 @@ Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
-### MenuConfiguration
+
+### Menu
+Configuration
 ```xml
   <menu:menus>
     <menu:menu>
@@ -208,6 +213,7 @@ Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
+
 ### Popup Menus
 Configuration
 ```xml
@@ -242,6 +248,7 @@ Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
+
 ### Map Popup Menu
 Configuration
 ```xml
@@ -262,6 +269,7 @@ Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
+
 ### Legend Popup Menu
 Configuration
 ```xml
@@ -282,6 +290,7 @@ Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
+
 ### Layer Manager Popup Menu
 Configuration
 ```xml
