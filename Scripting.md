@@ -87,7 +87,7 @@ and schemas doc/schema/net/anwiba/schema/module/scripting/configuration.xsd
 
 ###Initialisation
 Configuration
-``` 
+```xml
   <initializer>
     <script:language>GROOVY</script:language>
     <script:groovyScript>
@@ -97,11 +97,12 @@ Configuration
 ``` 
 Groovy Binding
 * facade
+
 Java Injection
 * IFacade
 ### Closing
 Configuration
-``` 
+```xml
   <closer>
     <script:language>GROOVY</script:language>
     <script:groovyScript>
@@ -111,11 +112,12 @@ Configuration
 ``` 
 Groovy Binding
 * facadeChapter 
+
 Java Injection
 * IFacade
 Mode
 Configuration
-``` 
+```xml
   <modes>
     <mode>
         <name>FOO</name>
@@ -138,6 +140,7 @@ Groovy Binding
 * coordinateReferenceSystem
 * geometryReceiver
 * facade
+
 Java Injection
 * ICoordinate
 * ICoordinateReferenceSystem
@@ -145,7 +148,7 @@ Java Injection
 * IFacade
 ### Toolbar
 Configuration
-``` 
+```xml
   <toolbar>
     <toolbaritem>
         <menu:name>Load Backup</menu:name>
@@ -164,12 +167,13 @@ Groovy Binding
 * monitor
 * canceler
 * facade
+
 Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
 ### MenuConfiguration
-``` 
+```xml
   <menu:menus>
     <menu:menu>
         <menu:name>Scripting</menu:name>
@@ -181,13 +185,13 @@ Java Injection
                 :
             </script:script>
           </menu:menuitem>
-        ```  :
+            :
         <menu:submenu>
           :
         <menu:menuitem>
           <menu:name>Create Polygons</menu:name>
           <script:script>
-        ``` :
+            :
           </script:script>
         </menu:menuitem>
         :
@@ -199,13 +203,14 @@ Groovy Binding
 * monitor
 * canceler
 * facade
+
 Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
 ### Popup Menus
 Configuration
-``` 
+```xml
     <popup:popup>
         <popup:type>{Anchor Point}</popup:type>
         <popup:menuitem>
@@ -216,13 +221,13 @@ Configuration
             </popup:script>
           </popup:applicable>
           <script:script>
-        ``` :
+            :
           </script:script>
         </popup:menuitem>
         <popup:menuitem>
           <popup:name>Map Popup Script (java)</popup:name>
           <script:script>
-        ``` :
+            :
           </script:script>
         </popup:menuitem>
     </popup:popup>
@@ -232,13 +237,14 @@ Groovy Binding
 * monitor
 * canceler
 * facade
+
 Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
 ### Map Popup Menu
 Configuration
-``` 
+```xml
     <popup:popup>
         <popup:type>Map</popup:type>
         <popup:menuitem>
@@ -251,17 +257,18 @@ Groovy Binding
 * monitor
 * canceler
 * facade
+
 Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
 ### Legend Popup Menu
 Configuration
-``` 
+```xml
     <popup:popup>
         <popup:type>Layer</popup:type>
         <popup:menuitem>
-        ```:
+           :
         </popup:menuitem>
          :
     </popup:popup>
@@ -270,17 +277,18 @@ Groovy Binding
 * monitor
 * canceler
 * facade
+
 Java Injection
 * IMessageCollector
 * ICanceler
 * IFacade
 ### Layer Manager Popup Menu
 Configuration
-``` 
+```xml
     <popup:popup>
         <popup:type>LAYER_MANAGER</popup:type>
         <popup:menuitem>
-        ```:
+           :
         </popup:menuitem>
          :
     </popup:popup>
@@ -292,6 +300,7 @@ Groovy Binding
 * path
 * dataStoreReference
 * layerReference
+
 Java Injection
 * IMessageCollector
 * ICanceler
