@@ -1,5 +1,5 @@
 Welcome to the JGISShell wiki!
-#### [JGISShell Installation](https://github.com/AndreasWBartels/JGISShell/wiki/Installation)
+#### [JGISShell Installation](https://github.com/AndreasWBartels/JGISShell/wiki/JGISShell-Installation)
 
 #### [Enable Oracle Locator/Spatial support](https://github.com/AndreasWBartels/JGISShell/wiki/Enable-Oracle-Locator-Spatial-support)
 #### [Enable SAP HANA support](https://github.com/AndreasWBartels/JGISShell/wiki/Enable-SAP-HANA-support)
