@@ -255,7 +255,7 @@ Configuration
     <popup:popup>
         <popup:type>Map</popup:type>
         <popup:menuitem>
-        ```:
+           :
         </popup:menuitem>
          :
     </popup:popup>
