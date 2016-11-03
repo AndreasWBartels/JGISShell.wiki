@@ -26,3 +26,5 @@ cd JGISShell-master
 # Launch JGISShell
 ./run.sh
 ```
+
+[![linux installation](https://img.youtube.com/vi/HuO0rqcZIN8/0.jpg)](https://www.youtube.com/watch?v=HuO0rqcZIN8)
