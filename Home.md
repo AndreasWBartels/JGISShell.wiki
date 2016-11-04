@@ -18,5 +18,7 @@ Welcome to the JGISShell wiki!
 #### [Layer URL](https://github.com/AndreasWBartels/JGISShell/wiki/Layer-URL)
 
 ### Scripting
-#### [Scripting](https://github.com/AndreasWBartels/JGISShell/wiki/Scripting)
+#### [Scripting](https://github.com/AndreasWBartels/JGISShell/wiki/Scripting-Java-Doc)
+#### [Scripting](https://github.com/AndreasWBartels/JGISShell/wiki/Scripting-Scripts)
+#### [Scripting](https://github.com/AndreasWBartels/JGISShell/wiki/Scripting-Anchor-Points)
 
