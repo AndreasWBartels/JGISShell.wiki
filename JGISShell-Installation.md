@@ -4,6 +4,10 @@
 * Launch JGISShell with click or double click on JGISShell.jar
 * If you want, register JGISShell. Without registration JGISShell is only a Geodata Viewer.
 
+## Windows
+
+[![windows installation video](https://img.youtube.com/vi/baAMbC8Ztvo/0.jpg)](https://www.youtube.com/watch?v=baAMbC8Ztvo)
+
 ## Linux
 
 Debian Package using Systems
