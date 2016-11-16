@@ -53,6 +53,8 @@ Configuration
 Groovy Binding
 * coordinate
 * coordinateReferenceSystem
+* buttonNumber
+* clickCount
 * geometryReceiver
 * facade
 
