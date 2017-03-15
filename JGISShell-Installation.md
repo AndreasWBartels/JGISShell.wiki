@@ -8,11 +8,15 @@
 
 [![windows installation video](https://img.youtube.com/vi/baAMbC8Ztvo/0.jpg)](https://www.youtube.com/watch?v=baAMbC8Ztvo)
 
+(click image to play video)
+
 ## Linux
 
 Debian Package using Systems
 
 [![linux installation](https://img.youtube.com/vi/HuO0rqcZIN8/0.jpg)](https://www.youtube.com/watch?v=HuO0rqcZIN8)
+
+(click image to play video)
 
 Launch Terminal window 
 
