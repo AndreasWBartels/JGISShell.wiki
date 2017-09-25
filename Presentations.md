@@ -1,4 +1,4 @@
 ## Presentations
 ### DOAG Big Data / Geodata Days, Kassel 2017.09.21-22
 
-[![slides](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.png)](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)
+[![slides](https://github.com/AndreasWBartels/JGISShell/wiki/slides/Layer-Management_fuer_Oracle_Spatial-Locator_mit_JGISShell.png)](https://github.com/AndreasWBartels/JGISShell/wiki/slides/Layer-Management_fuer_Oracle_Spatial-Locator_mit_JGISShell.pdf)
