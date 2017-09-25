@@ -1,5 +1,8 @@
 Welcome to the JGISShell wiki!
 
+### Presentations
+#### [DOAG Geodata Days 2017 slides](https://github.com/AndreasWBartels/JGISShell/wiki/Presentations)
+
 ### Getting Started with JGISShell
 #### [JGISShell Installation](https://github.com/AndreasWBartels/JGISShell/wiki/JGISShell-Installation)
 #### [Sign up to enable scripting and layermanager](https://github.com/AndreasWBartels/JGISShell/wiki/Sign-Up)
