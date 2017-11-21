@@ -1,4 +1,4 @@
-###Initialisation
+### Initialization
 Configuration
 ```xml
   <initializer>
