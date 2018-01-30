@@ -7,6 +7,6 @@ Ask your Database Administrators for the libraries. If you are a developer, you 
 The sdoapi.jar is part of the "Oracle Big Data Spatial and Graph - Vector API".
 
 Copy
-* ojdbc6.jar to JGISShell/lib/ojdbc6-12.1.0.2.jar
-* orai18n.jar to JGISShell/lib/orai18n-12.1.0.2.jar
+* ojdbc6.jar to JGISShell/lib/ojdbc8-12.2.0.1.jar
+* orai18n.jar to JGISShell/lib/orai18n-12.2.0.1.jar
 * sdoapi.jar to JGISShell/lib/sdoapi-12.1.0.1b.jar
