@@ -1,6 +1,6 @@
 To enable Oracle Locator/Spatial support, you need the following JAR-Files:
 * orai18n.jar
-* ojdbc6.jar
+* ojdbc8.jar
 * sdoapi.jar
 
 Ask your Database Administrators for the libraries. If you are a developer, you can download the libraries from Oracle Technology Network.
