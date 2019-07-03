@@ -22,7 +22,7 @@ Launch Terminal window
 
 ```shell
 # Install JRE
-sudo apt install openjdk-8-jre
+sudo apt install openjdk-11-jre
 
 # Download JGISShell
 wget https://github.com/AndreasWBartels/JGISShell/archive/master.zip
