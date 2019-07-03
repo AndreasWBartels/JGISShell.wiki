@@ -11,7 +11,6 @@ Welcome to the JGISShell wiki!
 ### Enable not deployable libraries using datastore
 #### [Enable Oracle Locator/Spatial support](https://github.com/AndreasWBartels/JGISShell/wiki/Enable-Oracle-Locator-Spatial-support)
 #### [Enable SAP HANA support](https://github.com/AndreasWBartels/JGISShell/wiki/Enable-SAP-HANA-support)
-#### [Enable ESRI SDE support](https://github.com/AndreasWBartels/JGISShell/wiki/Enable-ESRI-SDE-support)
 
 ### First steps
 #### [Open Layer](https://github.com/AndreasWBartels/JGISShell/wiki/Open-Layers)
