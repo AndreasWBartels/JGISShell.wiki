@@ -5,7 +5,6 @@ Welcome to the JGISShell wiki!
 
 ### Getting Started with JGISShell
 #### [JGISShell Installation](https://github.com/AndreasWBartels/JGISShell/wiki/JGISShell-Installation)
-#### [Sign up to enable scripting and layermanager](https://github.com/AndreasWBartels/JGISShell/wiki/Sign-Up)
 #### [Create sample data](https://github.com/AndreasWBartels/JGISShell/wiki/Create-Sample-Data)
 
 ### Enable not deployable libraries using datastore
