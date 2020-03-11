@@ -9,4 +9,4 @@ The sdoapi.jar is part of the "Oracle Big Data Spatial and Graph - Vector API".
 Copy
 * ojdbc8.jar to JGISShell/lib/ojdbc10-19.3.0.0.jar
 * orai18n.jar to JGISShell/lib/orai18n-19.3.0.0.jar
-* sdoapi.jar to JGISShell/lib/sdoapi-19.0.0.ß.jar
+* sdoapi.jar to JGISShell/lib/sdoapi-19.2.0.0.jar
